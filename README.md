@@ -41,9 +41,9 @@ FastAPI · DuckDB · React · Next.js · Three.js · Docker · GitHub Actions
 ## Quote of the day
 
 <!-- quote:start -->
-> Truth can only be found in one place: the code.
+> Correlation does not imply causation.
 >
-> — Robert C. Martin
+> — Statistics 101
 <!-- quote:end -->
 
 ---
