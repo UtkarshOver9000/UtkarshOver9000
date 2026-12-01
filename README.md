@@ -41,9 +41,9 @@ FastAPI · DuckDB · React · Next.js · Three.js · Docker · GitHub Actions
 ## Quote of the day
 
 <!-- quote:start -->
-> Premature optimization is the root of all evil.
+> All models are wrong, but some are useful.
 >
-> — Donald Knuth
+> — George Box
 <!-- quote:end -->
 
 ---
