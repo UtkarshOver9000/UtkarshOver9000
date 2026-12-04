@@ -41,9 +41,9 @@ FastAPI · DuckDB · React · Next.js · Three.js · Docker · GitHub Actions
 ## Quote of the day
 
 <!-- quote:start -->
-> Talk is cheap. Show me the code.
+> Program testing can be used to show the presence of bugs, but never to show their absence.
 >
-> — Linus Torvalds
+> — Edsger W. Dijkstra
 <!-- quote:end -->
 
 ---
