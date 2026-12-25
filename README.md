@@ -41,9 +41,9 @@ FastAPI · DuckDB · React · Next.js · Three.js · Docker · GitHub Actions
 ## Quote of the day
 
 <!-- quote:start -->
-> Correlation does not imply causation.
+> Premature optimization is the root of all evil.
 >
-> — Statistics 101
+> — Donald Knuth
 <!-- quote:end -->
 
 ---
