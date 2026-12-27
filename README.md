@@ -41,9 +41,9 @@ FastAPI · DuckDB · React · Next.js · Three.js · Docker · GitHub Actions
 ## Quote of the day
 
 <!-- quote:start -->
-> All models are wrong, but some are useful.
+> Talk is cheap. Show me the code.
 >
-> — George Box
+> — Linus Torvalds
 <!-- quote:end -->
 
 ---
